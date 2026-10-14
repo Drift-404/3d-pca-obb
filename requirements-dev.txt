@@ -1,0 +1,5 @@
+# Development dependencies for PCA-OBB project
+numpy>=1.24
+pytest>=7.0
+ruff>=0.4
+
